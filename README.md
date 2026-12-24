@@ -49,3 +49,34 @@ data-science-eda-minor_project/
 ├── requirements.txt
 ├── LICENSE
 └── README.md
+
+---
+
+## 🚀 How to Run Locally
+
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/Meet-Tank/data-science-eda-minor_project.git
+   cd data-science-eda-minor_project
+   ```
+
+2. **Create & activate environment:**
+   ```bash
+   conda create -n olist_eda python=3.11 -y
+   conda activate olist_eda
+   pip install -r requirements.txt
+   ```
+
+3. **Download the dataset:**
+   Download from [Kaggle](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce) and extract all 9 CSV files into `data/raw/`.
+
+4. **Launch Jupyter Notebook:**
+   ```bash
+   jupyter notebook
+   ```
+   Run notebooks `01` through `06` in order.
+
+---
+
+## 📝 License
+This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
